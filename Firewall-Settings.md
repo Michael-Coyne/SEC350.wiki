@@ -78,7 +78,7 @@ set firewall name DMZ-WAN enable-default-log
 set firewall name DMZ-WAN rule 1 action 'accept'
 set firewall name DMZ-WAN rule 1 state established 'enable'
 
-# Only use line below if NGINX needs network
+
 set firewall name DMZ-WAN rule 999 action 'accept'
 set firewall name DMZ-WAN rule 999 source address '172.16.50.3'
 
