@@ -1,4 +1,4 @@
-set interfaces ethernet eth0 address '10.0.17.115/24'
+``set interfaces ethernet eth0 address '10.0.17.115/24'
 set interfaces ethernet eth0 description 'michael-WAN'
 
 set interfaces ethernet eth1 address '172.16.50.2/29'
